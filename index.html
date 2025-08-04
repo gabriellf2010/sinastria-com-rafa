@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sinastria com a Rafa - Astrologia para Relacionamentos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #6e45e2 0%, #88d3ce 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .testimonial-card {
+            background: linear-gradient(145deg, #ffffff 0%, #f9f9f9 100%);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #6e45e2;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover:after {
+            width: 100%;
+        }
+        .price-card {
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        .price-card:hover {
+            border-color: #6e45e2;
+        }
+        .sticky-nav {
+            transition: all 0.3s ease;
+        }
+        .sticky-nav.scrolled {
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="sticky-nav fixed w-full top-0 z-50 bg-white py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center">
+                <a href="#" class="text-2xl font-bold text-purple-600">Sinastria com a Rafa</a>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#sinastria" class="nav-link text-gray-700 hover:text-purple-600">Sinastria</a>
+                <a href="#mapa-composto" class="nav-link text-gray-700 hover:text-purple-600">Mapa Composto</a>
+                <a href="#mapa-progredido" class="nav-link text-gray-700 hover:text-purple-600">Mapa Progredido</a>
+                <a href="#ebook" class="nav-link text-gray-700 hover:text-purple-600">E-book</a>
+                <a href="#depoimentos" class="nav-link text-gray-700 hover:text-purple-600">Depoimentos</a>
+                <a href="#contato" class="nav-link text-gray-700 hover:text-purple-600">Contato</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-toggle" class="text-gray-700 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white py-2 px-6 shadow-lg">
+            <a href="#sinastria" class="block py-2 text-gray-700 hover:text-purple-600">Sinastria</a>
+            <a href="#mapa-composto" class="block py-2 text-gray-700 hover:text-purple-600">Mapa Composto</a>
+            <a href="#mapa-progredido" class="block py-2 text-gray-700 hover:text-purple-600">Mapa Progredido</a>
+            <a href="#ebook" class="block py-2 text-gray-700 hover:text-purple-600">E-book</a>
+            <a href="#depoimentos" class="block py-2 text-gray-700 hover:text-purple-600">Depoimentos</a>
+            <a href="#contato" class="block py-2 text-gray-700 hover:text-purple-600">Contato</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white pt-32 pb-20 md:pt-40 md:pb-28">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">Transforme seus relacionamentos através da Astrologia</h1>
+                <p class="text-xl mb-8">O local para você transmutar, ressignificar e potencializar os seus relacionamentos interpessoais através da Astrologia.</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#servicos" class="bg-white text-purple-600 hover:bg-gray-100 px-6 py-3 rounded-lg font-semibold text-center transition duration-300">Conheça nossos serviços</a>
+                    <a href="#contato" class="border-2 border-white hover:bg-white hover:text-purple-600 px-6 py-3 rounded-lg font-semibold text-center transition duration-300">Agendar consulta</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <img src="https://sinastriacomarafa.com.br/wp-content/webp-express/webp-images/uploads/2024/03/NEW-LOGO-1-1024x1024.png.webp" alt="Logo Sinastria com a Rafa" class="w-64 h-64 md:w-80 md:h-80 object-contain">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16">ENTENDA COMO CADA MAPA IRÁ TE AJUDAR</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Sinastria Card -->
+                <div id="sinastria" class="bg-white rounded-xl shadow-md overflow-hidden card-hover transition duration-300">
+                    <img src="https://sinastriacomarafa.com.br/wp-content/webp-express/webp-images/uploads/2024/03/13-732x1024.png.webp" alt="Sinastria" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-purple-600">SINASTRIA</h3>
+                        <p class="text-gray-600 mb-4">O Mapa de Relacionamento de Sinastria é um Mapa específico para casais, amigos, sócios ou familiares que buscam entender a dinâmica e interação dentro de uma relação através da técnica de sobreposições e cruzamento entre dois Mapas Natais.</p>
+                        <p class="text-gray-600 mb-4">A Sinastria traz um amontoado de tendências de energias que poderão vir à tona durante a convivência de duas pessoas.</p>
+                        <div class="flex flex-col space-y-3">
+                            <a href="https://sinastriacomarafa.com.br/sinastria" class="text-purple-600 hover:text-purple-800 font-medium">Saiba mais</a>
+                            <a href="https://pay.kirvano.com/399d3e4d-70ee-49e6-8210-30fb672009f6" class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-lg text-center font-medium transition duration-300">AGENDE AQUI</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mapa Composto Card -->
+                <div id="mapa-composto" class="bg-white rounded-xl shadow-md overflow-hidden card-hover transition duration-300">
+                    <img src="https://via.placeholder.com/800x600" alt="Mapa Composto" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-purple-600">MAPA COMPOSTO</h3>
+                        <p class="text-gray-600 mb-4">O Mapa Composto de Relacionamento é um Mapa que, Astrologicamente mencionando, utiliza a técnica de Pontos Médios.</p>
+                        <p class="text-gray-600 mb-4">O Mapa Composto é um mapa específico para casais. Sua tamanha assertividade auxilia casais a entenderem a longo prazo quais energias existirão na sua relação. Energias estas que podem ser benéficas ou prejudiciais.</p>
+                        <div class="flex flex-col space-y-3">
+                            <a href="https://sinastriacomarafa.com.br/mapacomposto" class="text-purple-600 hover:text-purple-800 font-medium">Saiba mais</a>
+                            <a href="https://pay.kirvano.com/7449f91e-3974-4c7f-bece-944571530478" class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-lg text-center font-medium transition duration-300">AGENDE AQUI</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mapa Progredido Card -->
+                <div id="mapa-progredido" class="bg-white rounded-xl shadow-md overflow-hidden card-hover transition duration-300">
+                    <img src="https://via.placeholder.com/800x600" alt="Mapa Progredido" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3 text-purple-600">MAPA PROGREDIDO</h3>
+                        <p class="text-gray-600 mb-4">O Mapa Progredido é um mapa ideal para casais que buscam entender como os trânsitos irão afetar o seu relacionamento ao longo de um ano.</p>
+                        <p class="text-gray-600 mb-4">Confecciono esse Mapa com técnicas exclusivas que irão auxiliar o casal a se preparar para eventuais trânsitos mais delicados e também a como aproveitarem os trânsitos benéficos em sua totalidade.</p>
+                        <div class="flex flex-col space-y-3">
+                            <a href="#contato" class="text-purple-600 hover:text-purple-800 font-medium">Saiba mais</a>
+                            <a href="https://pay.kirvano.com/1e4c22d3-e9ad-459c-9802-899baff971e9" class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-lg text-center font-medium transition duration-300">AGENDE AQUI</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Methods Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-4">CABEM NO SEU BOLSO</h2>
+            <p class="text-xl text-center mb-12 text-gray-600">MÉTODOS DE PAGAMENTO FLEXÍVEIS</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Credit Card -->
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-credit-card text-3xl text-purple-600 mr-4"></i>
+                        <h3 class="text-xl font-bold">Cartão de crédito em 12x</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Você terá a opção de escolher o método de pagamento no cartão em até 12x com juros.</p>
+                    <a href="#" class="text-purple-600 hover:text-purple-800 font-medium">Ver parcelamento</a>
+                </div>
+                
+                <!-- PIX -->
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-qrcode text-3xl text-purple-600 mr-4"></i>
+                        <h3 class="text-xl font-bold">PIX</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">É bem rápido e prático. Escolhendo a opção Mercado Pago via Pix, você receberá um QR Code para prosseguir com a compra do seu Mapa de Sinastria.</p>
+                </div>
+                
+                <!-- PayPal/Wise -->
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-globe text-3xl text-purple-600 mr-4"></i>
+                        <h3 class="text-xl font-bold">PayPal ou Wise</h3>
+                    </div>
+                    <p class="text-gray-600 mb-4">Essas formas são ideais se você mora no exterior! Se já possui o cadastro nesses bancos, ficará ainda mais fácil de prosseguir com a compra.</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 bg-purple-50 p-6 rounded-lg">
+                <h3 class="text-xl font-bold mb-4 text-purple-600">FORMAS DE ENVIO E DATA PARA ENTREGA</h3>
+                <p class="text-gray-600 mb-4">As formas de envio são os formatos que você desejará receber o Mapa. Essa etapa você escolherá na aba de agendamentos. Assim que você realizar a compra do Mapa, receberá em seu e-mail um link para prosseguir com o agendamento e colocar os seus dados e da outra pessoa.</p>
+                
+                <div class="grid md:grid-cols-2 gap-6 mt-8">
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <div class="flex items-center mb-3">
+                            <i class="fas fa-file-pdf text-2xl text-purple-600 mr-3"></i>
+                            <h4 class="font-bold">PDF</h4>
+                        </div>
+                        <p class="text-gray-600 text-sm">O PDF é um Mapa Digitalizado por mim com cerca de 30 páginas, ou seja, escrito. Nele, identifico os principais aspectos da sua Sinastria e escrevo o significado dos mesmos, exemplificando os pontos fortes e fracos de um determinado aspecto, se tiver.</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <div class="flex items-center mb-3">
+                            <i class="fas fa-microphone text-2xl text-purple-600 mr-3"></i>
+                            <h4 class="font-bold">Gravação de Áudio</h4>
+                        </div>
+                        <p class="text-gray-600 text-sm">Esse formato é enviado através de um link cujo arquivo está em um Drive contendo cerca de 40 minutos. E mesmo que você não tenha conta no Drive, poderá acessá-lo, baixá-lo e ouvir em qualquer dispositivo.</p>
+                    </div>
+                </div>
+                
+                <div class="mt-6 bg-purple-100 p-4 rounded-lg">
+                    <p class="font-medium text-purple-700">Data para entrega: entre abril e maio de 2025</p>
+                    <p class="text-purple-600 font-bold mt-2">Aproveite para garantir a sua vaga!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">INVISTA NO SEU RELACIONAMENTO</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Sinastria Price -->
+                <div class="price-card bg-white rounded-xl shadow-md p-6">
+                    <h3 class="text-xl font-bold mb-4 text-purple-600">SINASTRIA</h3>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Combinação de personalidades</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Casamento e longevidade</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Filhos e relação com eles</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Chances de estabilidade</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Identificar conflitos</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Almas gêmeas ou relação destinada</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Comunicação</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Química sexual</span>
+                        </li>
+                    </ul>
+                    <div class="mt-6 pt-6 border-t border-gray-200">
+                        <p class="text-sm text-gray-500">POR APENAS</p>
+                        <p class="text-3xl font-bold text-purple-600">R$ 410,00</p>
+                        <a href="https://pay.kirvano.com/399d3e4d-70ee-49e6-8210-30fb672009f6" class="block mt-4 bg-purple-600 hover:bg-purple-700 text-white px-4 py-3 rounded-lg text-center font-medium transition duration-300">QUERO AGENDAR</a>
+                    </div>
+                </div>
+                
+                <!-- Mapa Composto Price -->
+                <div class="price-card bg-white rounded-xl shadow-md p-6">
+                    <h3 class="text-xl font-bold mb-4 text-purple-600">MAPA COMPOSTO</h3>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Relacionamento de +6 meses</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Identificar pontos fortes</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Conflitos a longo prazo</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Planos e objetivos juntos</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Longevidade e casamento</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Possibilidade de filhos</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Construção de solidez</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Entender a energia fixa</span>
+                        </li>
+                    </ul>
+                    <div class="mt-6 pt-6 border-t border-gray-200">
+                        <p class="text-sm text-gray-500">POR APENAS</p>
+                        <p class="text-3xl font-bold text-purple-600">R$ 410,00</p>
+                        <a href="https://pay.kirvano.com/7449f91e-3974-4c7f-bece-944571530478" class="block mt-4 bg-purple-600 hover:bg-purple-700 text-white px-4 py-3 rounded-lg text-center font-medium transition duration-300">QUERO AGENDAR</a>
+                    </div>
+                </div>
+                
+                <!-- Mapa Progredido Price -->
+                <div class="price-card bg-white rounded-xl shadow-md p-6">
+                    <h3 class="text-xl font-bold mb-4 text-purple-600">MAPA PROGREDIDO</h3>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Identificar trânsitos futuros</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Entender impactos por 1 ano</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Fontes de possíveis conflitos</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Reconciliações</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Rupturas ou divórcios</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Possibilidade de gravidez</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Traições ou mentiras</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                            <span>Possibilidades de casamento</span>
+                        </li>
+                    </ul>
+                    <div class="mt-6 pt-6 border-t border-gray-200">
+                        <p class="text-sm text-gray-500">POR APENAS</p>
+                        <p class="text-3xl font-bold text-purple-600">R$ 450,00</p>
+                        <a href="https://pay.kirvano.com/1e4c22d3-e9ad-459c-9802-899baff971e9" class="block mt-4 bg-purple-600 hover:bg-purple-700 text-white px-4 py-3 rounded-lg text-center font-medium transition duration-300">QUERO AGENDAR</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="depoimentos" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">O QUE AS CLIENTES ESTÃO DIZENDO</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center">
+                            <i class="fas fa-user text-purple-600 text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold">Ana Carolina</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"A análise da Rafa foi incrivelmente precisa e me ajudou a entender aspectos do meu relacionamento que eu nem imaginava. Recomendo muito!"</p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center">
+                            <i class="fas fa-user text-purple-600 text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold">Juliana M.</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"O mapa composto revelou coisas sobre nosso relacionamento que só ficaram claras depois de 2 anos juntos. Foi como se tudo fizesse sentido finalmente."</p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center">
+                            <i class="fas fa-user text-purple-600 text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold">Fernanda S.</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"A gravação de áudio foi tão pessoal e detalhada que parecia que a Rafa nos conhecia há anos. As previsões do mapa progredido se concretizaram exatamente como ela disse."</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 4 -->
+                <div class="testimonial-card rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center">
+                            <i class="fas fa-user text-purple-600 text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold">Roberta T.</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Depois da análise, consegui entender porque certos conflitos aconteciam no meu casamento e como lidar melhor com eles. Mudou completamente nossa relação."</p>
+                </div>
+                
+                <!-- Testimonial 5 -->
+                <div class="testimonial-card rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center">
+                            <i class="fas fa-user text-purple-600 text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold">Camila R.</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"A Rafa tem um dom incrível para explicar conceitos complexos de forma simples. O PDF que recebi foi tão completo que já li várias vezes!"</p>
+                </div>
+                
+                <!-- Testimonial 6 -->
+                <div class="testimonial-card rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center">
+                            <i class="fas fa-user text-purple-600 text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="font-bold">Patrícia L.</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Fiz os três mapas e valeu cada centavo. As previsões sobre possibilidade de gravidez se concretizaram 3 meses depois da análise. Mágico!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- E-book Section -->
+    <section id="ebook" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <h2 class="text-3xl font-bold mb-4">E-BOOK</h2>
+                    <h3 class="text-2xl font-bold text-purple-600 mb-6">ALMAS GÊMEAS NA ASTROLOGIA DO AMOR</h3>
+                    <p class="text-gray-600 mb-4">Por vezes, há pessoas que cruzam o nosso caminho e não sabemos ao certo o porquê delas se tornarem tão especiais. Em pouco tempo, uma grande atração ocorre — e uma sensação inconsciente de que há um elo espiritual as envolvendo se manifesta.</p>
+                    <p class="text-gray-600 mb-6">Com poucas conversas ou encontros, uma significativa e envolvente paixão poderá surgir sem nem ao menos vocês perceberem, e a vontade de estarem juntos pode ser maior do que qualquer coisa.</p>
+                    <p class="text-gray-600 mb-6">A familiaridade e a grande sensação de vocês já terem se conhecido antes pode fazer parte dessa relação. Sabe aquela sensação de que você já conhece a outra pessoa por inteiro, sem ela precisar sequer entrar em detalhes sobre si mesma? Bom, é sobre isso que esse livro poderá te ajudar.</p>
+                    <a href="https://sinastriacomarafa.com.br/ebook-almas-gemeas-na-astrologia-do-amor/" class="bg-purple-600 hover:bg-purple-700 text-white px-6 py-3 rounded-lg font-medium inline-block transition duration-300">SAIBA MAIS</a>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://via.placeholder.com/600x800" alt="E-book Almas Gêmeas na Astrologia do Amor" class="rounded-lg shadow-lg w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-8 md:mb-0 flex justify-center">
+                    <img src="https://via.placeholder.com/400x400" alt="Rafaela Almeida" class="rounded-full w-64 h-64 object-cover border-4 border-purple-100">
+                </div>
+                <div class="md:w-2/3 md:pl-12">
+                    <h2 class="text-3xl font-bold mb-6">RAFAELA ALMEIDA</h2>
+                    <p class="text-gray-600 mb-4">Rafaela Almeida é bacharel em Direito e Astróloga. Desde os quatorze anos estuda sobre a Astrologia e seus mistérios, mas especializou-se na confecção de Sinastrias e Mapas Compostos, área da Astrologia que estuda os relacionamentos humanos e já mudou mais de 1400 relacionamentos.</p>
+                    <p class="text-gray-600 mb-4">Curiosamente, o seu Saturno na Casa 7 e seu Meio do Céu em Gêmeos não poderia levá-la para outro caminho a não ser fazê-la se apaixonar por esse Universo astrológico.</p>
+                    <p class="text-gray-600">O seu sonho é poder fazer com que as pessoas expandam a sua consciência para esse ramo da Astrologia — que vai muito além do autoconhecimento, mas também sobre como cada ser humano pode conviver em harmonia com o outro. Nessa jornada, vem ensinando através de cursos e da assinatura Astroamor, de forma responsável e consciente, a seus alunos para trazer mais e mais pessoas para esse mundo fantástico que é o conhecimento esotérico.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">PERGUNTAS FREQUENTES</h2>
+            
+            <div class="max-w-3xl mx-auto">
+                <!-- FAQ Item 1 -->
+                <div class="mb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left bg-white p-4 rounded-lg shadow-sm hover:bg-gray-50 transition duration-300">
+                        <h3 class="font-bold text-purple-600">Como posso agendar e realizar o pagamento?</h3>
+                        <i class="fas fa-chevron-down text-purple-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden bg-white p-4 rounded-b-lg">
+                        <ol class="list-decimal pl-5 space-y-2 text-gray-600">
+                            <li>Primeiramente, realize o seu agendamento através do link abaixo.</li>
+                            <li>Após finalizar o pré-agendamento, basta você realizar o pagamento através do link que será gerado na tela de confirmação.</li>
+                            <li>Em caso de não pagamento, o sistema cancelará automaticamente o seu pré-agendamento em até 1 hora.</li>
+                        </ol>
+                        <a href="https://sinastriacomarafa.com.br/agendamento" class="inline-block mt-4 text-purple-600 hover:text-purple-800 font-medium">Agendar meu mapa</a>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="mb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left bg-white p-4 rounded-lg shadow-sm hover:bg-gray-50 transition duration-300">
+                        <h3 class="font-bold text-purple-600">O que eu preciso para fazer o meu Mapa de Sinastria?</h3>
+                        <i class="fas fa-chevron-down text-purple-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden bg-white p-4 rounded-b-lg">
+                        <p class="text-gray-600">Será preciso saber a data de nascimento, horário e local de nascimento de ambas as pessoas.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="mb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left bg-white p-4 rounded-lg shadow-sm hover:bg-gray-50 transition duration-300">
+                        <h3 class="font-bold text-purple-600">Posso confeccionar o mapa de Sinastria junto com o Mapa Composto?</h3>
+                        <i class="fas fa-chevron-down text-purple-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden bg-white p-4 rounded-b-lg">
+                        <p class="text-gray-600">Com toda certeza! E essa será a análise mais completa possível. Ambos os mapas se complementam, então é (muito) recomendado que sejam confeccionados juntos.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="mb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left bg-white p-4 rounded-lg shadow-sm hover:bg-gray-50 transition duration-300">
+                        <h3 class="font-bold text-purple-600">Não tenho o horário da outra pessoa, posso fazer mesmo assim?</h3>
+                        <i class="fas fa-chevron-down text-purple-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden bg-white p-4 rounded-b-lg">
+                        <p class="text-gray-600">Sim. Caso não possua o horário, inclua no formulário de agendamento essa informação. Será realizada uma alteração e projeção de horário assertivo.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 5 -->
+                <div class="mb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left bg-white p-4 rounded-lg shadow-sm hover:bg-gray-50 transition duration-300">
+                        <h3 class="font-bold text-purple-600">Você utiliza asteroides na sua leitura?</h3>
+                        <i class="fas fa-chevron-down text-purple-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden bg-white p-4 rounded-b-lg">
+                        <p class="text-gray-600">Sim. Vértice, Lilith, Quíron, Valentine, Psique, Eros e Vesta são alguns dos asteroides observados nos Mapas. Sua relevância dependerá do tipo de aspecto que estiver formando no Mapa. Inclusive, esse é um dos grandes diferenciais da Sinastria com a Rafa.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 6 -->
+                <div class="mb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left bg-white p-4 rounded-lg shadow-sm hover:bg-gray-50 transition duration-300">
+                        <h3 class="font-bold text-purple-600">Sou homossexual, posso confeccionar o Mapa com o(a) parceiro(a)?</h3>
+                        <i class="fas fa-chevron-down text-purple-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden bg-white p-4 rounded-b-lg">
+                        <p class="text-gray-600">Não há problema algum.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 7 -->
+                <div class="mb-6">
+                    <button class="faq-toggle flex justify-between items-center w-full text-left bg-white p-4 rounded-lg shadow-sm hover:bg-gray-50 transition duration-300">
+                        <h3 class="font-bold text-purple-600">Depois de receber o Mapa, posso tirar dúvidas?</h3>
+                        <i class="fas fa-chevron-down text-purple-600 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden bg-white p-4 rounded-b-lg">
+                        <p class="text-gray-600">Sim! Você terá 5 dias para tirar qualquer dúvida relativa ao Mapa entregue. Envie sua dúvida via E-mail ou Whatsapp e aguarde o retorno.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="https://sinastriacomarafa.com.br/loja" class="bg-purple-600 hover:bg-purple-700 text-white px-8 py-4 rounded-lg font-bold text-lg inline-block transition duration-300">NÃO TENHO MAIS DÚVIDAS E QUERO AGENDAR!</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">ÚLTIMOS ARTIGOS DO BLOG</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Blog Post 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition duration-300">
+                    <img src="https://via.placeholder.com/800x500" alt="Lua em quadratura ou oposição com Plutão na Sinastria" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Lua em quadratura ou oposição com Plutão na Sinastria</h3>
+                        <a href="https://sinastriacomarafa.com.br/lua-em-quadratura-ou-oposicao-com-plutao-na-sinastria/" class="text-purple-600 hover:text-purple-800 font-medium">Ler mais</a>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition duration-300">
+                    <img src="https://via.placeholder.com/800x500" alt="Comunicação delicada" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Comunicação delicada</h3>
+                        <a href="https://sinastriacomarafa.com.br/comunicacao-delicada/" class="text-purple-600 hover:text-purple-800 font-medium">Ler mais</a>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 3 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition duration-300">
+                    <img src="https://via.placeholder.com/800x500" alt="Transformação de traumas" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">Transformação de traumas</h3>
+                        <a href="https://sinastriacomarafa.com.br/transformacao-de-traumas/" class="text-purple-600 hover:text-purple-800 font-medium">Ler mais</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-16 bg-purple-700 text-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-6">PRONTA PARA TRANSFORMAR SEU RELACIONAMENTO?</h2>
+                <p class="text-xl mb-8">Entre em contato para agendar sua consulta ou tirar dúvidas sobre nossos serviços.</p>
+                
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="http://wa.me/5511948069797" class="bg-green-500 hover:bg-green-600 px-6 py-3 rounded-lg font-semibold flex items-center justify-center transition duration-300">
+                        <i class="fab fa-whatsapp text-xl mr-2"></i> WhatsApp
+                    </a>
+                    <a href="mailto:contato@sinastriacomarafa.com.br" class="bg-white text-purple-700 hover:bg-gray-100 px-6 py-3 rounded-lg font-semibold flex items-center justify-center transition duration-300">
+                        <i class="fas fa-envelope text-xl mr-2"></i> E-mail
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Logo and Info -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Sinastria com a Rafa</h3>
+                    <p class="text-gray-400 mb-4">Transformando relacionamentos através da Astrologia.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Links -->
+                <div>
+                    <h4 class="font-bold mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#sinastria" class="text-gray-400 hover:text-white transition duration-300">Sinastria</a></li>
+                        <li><a href="#mapa-composto" class="text-gray-400 hover:text-white transition duration-300">Mapa Composto</a></li>
+                        <li><a href="#mapa-progredido" class="text-gray-400 hover:text-white transition duration-300">Mapa Progredido</a></li>
+                        <li><a href="#ebook" class="text-gray-400 hover:text-white transition duration-300">E-book</a></li>
+                        <li><a href="#depoimentos" class="text-gray-400 hover:text-white transition duration-300">Depoimentos</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Payment Methods -->
+                <div>
+                    <h4 class="font-bold mb-4">Formas de Pagamento</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-credit-card mr-2"></i>
+                            <span>Cartão de crédito (até 12x)</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-qrcode mr-2"></i>
+                            <span>PIX</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fab fa-paypal mr-2"></i>
+                            <span>PayPal</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-globe mr-2"></i>
+                            <span>Wise (internacional)</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-bold mb-4">Contato</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2"></i>
+                            <span>contato@sinastriacomarafa.com.br</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fab fa-whatsapp mr-2"></i>
+                            <span>(11) 94806-9797</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2024 Sinastria com a Rafa. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="http://wa.me/5511948069797" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-lg hover:bg-green-600 transition duration-300 z-40">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // FAQ toggle
+        document.querySelectorAll('.faq-toggle').forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                content.classList.toggle('hidden');
+                icon.classList.toggle('fa-chevron-down');
+                icon.classList.toggle('fa-chevron-up');
+            });
+        });
+
+        // Sticky nav on scroll
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('.sticky-nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if (!document.getElementById('mobile-menu').classList.contains('hidden')) {
+                        document.getElementById('mobile-menu').classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
